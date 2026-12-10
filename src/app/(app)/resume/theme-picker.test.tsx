@@ -30,7 +30,7 @@ describe("ThemePicker", () => {
     for (const name of ["Classic", "Modern", "Minimal", "Technical", "Ledger", "Signal", "Studio", "Chronicle", "Folio", "Console", "Atlas"]) {
       expect(screen.getByRole("button", { name: `${name} theme` })).toBeInTheDocument();
     }
-    expect(screen.getAllByText("Jane Doe")).toHaveLength(12);
+    expect(screen.getAllByText("Jane Doe")).toHaveLength(13);
   });
 
   it("sketches a banner theme's name on its accent, in the color that reads on it", () => {

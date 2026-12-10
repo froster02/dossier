@@ -1,5 +1,337 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
+exports[`ResumeDocument > renders the demo profile in Arush Classic 1`] = `
+<article
+  aria-label="Resume"
+  class="_page_fa1ef7 _centered_fa1ef7 _page_0bf242"
+  dir="ltr"
+  style="--page-height: 905; --paper-width: 210; --paper-height: 297; --pad-y: 38; --pad-x: 42; --gap: 14; --item-gap: 7; --font-size: 9.5; --line-height: 1.42; --head-font: var(--script-fonts), var(--typeface-greek-serif), var(--typeface-source-serif); --body-font: var(--script-fonts), var(--typeface-greek-serif), var(--typeface-source-serif); --accent: #1d1c1a; --name-size: 30; --name-weight: 500; --heading-size: 12; --heading-weight: 600; --heading-transform: none; --heading-tracking: 0; --heading-rule: 1; --heading-padding: 3; --sidebar-width: 150; --sidebar-gap: 28;"
+>
+  <header
+    class="_header_0bf242"
+  >
+    <h1
+      class="_name_0bf242"
+    >
+      Jane Doe
+    </h1>
+    <p
+      class="_contacts_0bf242"
+    >
+      Rotterdam, Netherlands
+        |  
+      <a
+        href="mailto:jane.doe@example.com"
+      >
+        jane.doe@example.com
+      </a>
+        |  
+      +31 6 1234 5678
+    </p>
+    <p
+      class="_contacts_0bf242"
+    >
+      <a
+        href="https://linkedin.com/in/janedoe-example"
+      >
+        LinkedIn
+      </a>
+        |  
+      <a
+        href="https://example.com"
+      >
+        GitHub
+      </a>
+        |  
+      <a
+        href="https://leetcode.com/u/froster02/"
+      >
+        LeetCode
+      </a>
+    </p>
+  </header>
+  <div
+    class="_columns_fa1ef7"
+  >
+    <div
+      class="_column_fa1ef7 _column_0bf242"
+    >
+      <section
+        class="_section_fa1ef7"
+      >
+        <h2
+          class="_sectionTitle_fa1ef7"
+        >
+          Summary
+        </h2>
+        <div
+          data-unit="summary"
+        >
+          <p
+            class="_text_0bf242"
+          >
+            Product designer with nine years of experience turning complicated operational tools into calm, usable software. I like working close to engineering and closer to the people who use what we build.
+          </p>
+        </div>
+      </section>
+      <section
+        class="_section_fa1ef7"
+      >
+        <h2
+          class="_sectionTitle_fa1ef7"
+        >
+          Experience
+        </h2>
+        <div
+          class="_entry_0bf242"
+          data-unit="experience:e1"
+        >
+          <div
+            class="_row_0bf242"
+          >
+            <p>
+              <strong>
+                Northwind Logistics
+              </strong>
+            </p>
+            <span
+              class="_end_0bf242"
+            >
+              Rotterdam
+            </span>
+          </div>
+          <div
+            class="_row_0bf242"
+          >
+            <p>
+              <em>
+                Senior Product Designer
+              </em>
+            </p>
+            <span
+              class="_end_0bf242"
+            >
+              Mar 2021 to Present
+            </span>
+          </div>
+          <ul
+            class="_bullets_0bf242"
+          >
+            <li>
+              Led the redesign of the carrier portal used daily by 4,000+ dispatchers
+            </li>
+            <li>
+              Built and maintained the design system across six product teams
+            </li>
+            <li>
+              Mentored three junior designers through their first year
+            </li>
+          </ul>
+        </div>
+        <div
+          class="_entry_0bf242"
+          data-unit="experience:e2"
+        >
+          <div
+            class="_row_0bf242"
+          >
+            <p>
+              <strong>
+                Fieldnote
+              </strong>
+            </p>
+            <span
+              class="_end_0bf242"
+            >
+              Amsterdam
+            </span>
+          </div>
+          <div
+            class="_row_0bf242"
+          >
+            <p>
+              <em>
+                Product Designer
+              </em>
+            </p>
+            <span
+              class="_end_0bf242"
+            >
+              Jun 2018 to Feb 2021
+            </span>
+          </div>
+          <ul
+            class="_bullets_0bf242"
+          >
+            <li>
+              Designed the mobile note-taking app from first prototype to 120k users
+            </li>
+            <li>
+              Ran monthly research sessions with field researchers
+            </li>
+          </ul>
+        </div>
+        <div
+          class="_entry_0bf242"
+          data-unit="experience:e3"
+        >
+          <div
+            class="_row_0bf242"
+          >
+            <p>
+              <strong>
+                Studio Brik
+              </strong>
+            </p>
+            <span
+              class="_end_0bf242"
+            >
+              Rotterdam
+            </span>
+          </div>
+          <div
+            class="_row_0bf242"
+          >
+            <p>
+              <em>
+                UX Designer
+              </em>
+            </p>
+            <span
+              class="_end_0bf242"
+            >
+              Sep 2015 to May 2018
+            </span>
+          </div>
+          <ul
+            class="_bullets_0bf242"
+          >
+            <li>
+              Delivered web projects for cultural institutions and municipalities
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section
+        class="_section_fa1ef7"
+      >
+        <h2
+          class="_sectionTitle_fa1ef7"
+        >
+          Projects
+        </h2>
+        <div
+          class="_entry_0bf242"
+          data-unit="project:p1"
+        >
+          <p>
+            <strong>
+              Tidewater design tokens
+            </strong>
+              |  
+            <a
+              href="https://github.com/janedoe/tidewater"
+            >
+              GitHub
+            </a>
+          </p>
+          <p
+            class="_text_0bf242"
+          >
+            Built an open-source Figma plugin that turns design tokens into CSS variables Maintain it with two contributors; used by design teams at several logistics startups
+          </p>
+        </div>
+      </section>
+      <section
+        class="_section_fa1ef7"
+      >
+        <h2
+          class="_sectionTitle_fa1ef7"
+        >
+          Technical Skills
+        </h2>
+        <div
+          data-unit="skills"
+        >
+          <p>
+            Interaction design, Design systems, Prototyping, User research, Figma, HTML & CSS, Workshop facilitation
+          </p>
+        </div>
+      </section>
+      <section
+        class="_section_fa1ef7"
+      >
+        <h2
+          class="_sectionTitle_fa1ef7"
+        >
+          Education
+        </h2>
+        <div
+          data-unit="education:d1"
+        >
+          <div
+            class="_row_0bf242"
+          >
+            <p>
+              <strong>
+                MSc Design for Interaction
+              </strong>
+              , TU Delft
+            </p>
+            <span
+              class="_end_0bf242"
+            >
+              2013 to 2015
+            </span>
+          </div>
+        </div>
+        <div
+          data-unit="education:d2"
+        >
+          <div
+            class="_row_0bf242"
+          >
+            <p>
+              <strong>
+                BA Communication Design
+              </strong>
+              , Willem de Kooning Academy
+            </p>
+            <span
+              class="_end_0bf242"
+            >
+              2010 to 2013
+            </span>
+          </div>
+        </div>
+      </section>
+      <section
+        class="_section_fa1ef7"
+      >
+        <h2
+          class="_sectionTitle_fa1ef7"
+        >
+          Achievements and Certifications
+        </h2>
+        <div
+          class="_achievement_0bf242"
+          data-unit="publication:u1"
+        >
+          <strong>
+            Doe, J.
+          </strong>
+          , & Vermeer, K. (2016). Trust in automated scheduling: A field study with dispatch planners. 
+          <em>
+            Proceedings of the Delft Design Conference
+          </em>
+          , 4, 112–121.
+        </div>
+      </section>
+    </div>
+  </div>
+</article>
+`;
+
 exports[`ResumeDocument > renders the demo profile in Atlas 1`] = `
 <article
   aria-label="Resume"

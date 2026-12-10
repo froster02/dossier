@@ -1,0 +1,80 @@
+/* The "Arush Classic" resume (arush-classic-resume.tsx), on the page and section styles of document.module.css. */
+
+/* Doubled to win over document.module.css: the old resume's larger text on tighter lines. */
+.page.page {
+  font-size: calc(var(--u) * 9.8);
+  line-height: 1.16;
+}
+
+.column.column {
+  gap: calc(var(--u) * 7);
+}
+
+.column.column > section {
+  gap: calc(var(--u) * 4);
+}
+
+.header {
+  margin-bottom: calc(var(--u) * 6);
+  text-align: center;
+}
+
+.name {
+  font-family: var(--head-font);
+  font-size: calc(var(--u) * 20);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--doc-ink);
+}
+
+/* Keeps the spaces around each "|". */
+.contacts {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.contacts a,
+.entry a {
+  color: #0000b4;
+}
+
+.text {
+  text-align: justify;
+}
+
+.entry {
+  break-inside: avoid;
+}
+
+.entry + .entry {
+  margin-top: calc(var(--u) * 5);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: calc(var(--u) * 12);
+  break-after: avoid;
+  break-inside: avoid;
+}
+
+.end {
+  flex: none;
+  white-space: nowrap;
+}
+
+.bullets {
+  padding-inline-start: 1.1em;
+  list-style: disc;
+}
+
+.bullets li {
+  break-inside: avoid;
+}
+
+.achievement {
+  display: list-item;
+  margin-inline-start: 1.1em;
+  list-style: disc;
+}

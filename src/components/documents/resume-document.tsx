@@ -11,10 +11,11 @@ import { customKey, DEFAULT_SECTION_LAYOUT, inSidebar, sectionHeading, type Sect
 import { skillLine } from "@/lib/skill-groups";
 import { PHOTO_SHAPES, resolveTheme, type ThemeData } from "@/lib/themes";
 
+import { ArushClassicResume } from "./arush-classic-resume";
 import { Contact, ContactDetail, ContactLine, DocumentPage, DocumentSection, plainUnit, type UnitRenderer } from "./document-page";
 import styles from "./document.module.css";
 
-type ResumeDocumentProps = ResumeOptions & {
+export type ResumeDocumentProps = ResumeOptions & {
   theme: ThemeData;
   profile: ProfileData;
   paper: PaperSize;
@@ -50,6 +51,9 @@ const sampleText = (content: ResumeContent) =>
  * `renderUnit` with its unit id, for editing it in place (E8-3).
  */
 export function ResumeDocument({ theme, profile, paper, layout, sections = DEFAULT_SECTION_LAYOUT, language, renderUnit = plainUnit, fit = 0, ...options }: ResumeDocumentProps) {
+  if (theme.id === "arush-classic") {
+    return <ArushClassicResume theme={theme} profile={profile} paper={paper} layout={layout} language={language} renderUnit={renderUnit} {...options} />;
+  }
   const resolved = resolveTheme(theme, layout, fit);
   const labels = documentLabels(language);
   const content = resumeContent(profile, options, labels);
@@ -352,7 +356,7 @@ function EntryHead({ title, at, dates, timeline }: { title: string; at: ReactNod
 }
 
 /** A custom section's items in its format (#298). */
-function CustomSectionItems({ section, timeline, renderUnit }: { section: ResumeContent["customSections"][number]; timeline: boolean; renderUnit: UnitRenderer }) {
+export function CustomSectionItems({ section, timeline, renderUnit }: { section: ResumeContent["customSections"][number]; timeline: boolean; renderUnit: UnitRenderer }) {
   if (section.format === "INLINE") {
     return renderUnit({ id: `custom-inline:${section.id}`, children: <p>{section.items.map((item) => item.title).join(" · ")}</p> });
   }
